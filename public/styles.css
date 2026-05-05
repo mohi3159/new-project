@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; margin: 0; background: #f8fafc; color: #0f172a; }
+header { background: #0ea5e9; color: white; padding: 1rem 1.5rem; }
+main.grid { display: grid; grid-template-columns: 2fr 1fr; gap: 1rem; padding: 1rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: .75rem; }
+.card, .cart-item, #checkoutForm, #orders .order { background: white; border-radius: 10px; padding: .75rem; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+button { background: #0ea5e9; color: white; border: 0; padding: .45rem .7rem; border-radius: 8px; cursor: pointer; }
+input, select { width: 100%; margin-bottom: .5rem; padding: .5rem; }
+.qty { display: flex; gap: .4rem; align-items: center; }
+.totals { margin: .75rem 0; }
+@media (max-width: 900px) { main.grid { grid-template-columns: 1fr; } }
